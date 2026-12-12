@@ -8,7 +8,7 @@ I build desktop apps, browser tools, and self-hosted software I'd want to use my
 - **Virelo** turns your video folders into a streaming-style library that runs in your browser or on your own server. [Browser app](https://app.virelo.dev/) · [Website](https://virelo.dev/) · [GitHub](https://github.com/VireloHQ/Virelo)
 - **MCViewer** opens local Minecraft Java worlds in the browser, with resource packs and block editing. [Open viewer](https://mcv.riyo.me/) · [GitHub](https://github.com/Riyoway/MCViewer)
 - **FoldDeck** starts and monitors local web apps, bots, game servers, and Docker Compose stacks from one desktop dashboard. [Windows releases](https://github.com/Riyoway/FoldDeck/releases) · [GitHub](https://github.com/Riyoway/FoldDeck)
-- **IcoFino** turns your artwork into app icons and favicons with platform-ready exports. [Open editor](https://icofino.riyo.me/)
+- **IcoFino** turns your artwork into app icons and favicons with platform-ready exports. [Open editor](https://icofino.riyo.me/editor/) · [Website](https://icofino.riyo.me/)
 - **Proxcy** is a dashboard for exploring a public proxy dataset by country, protocol, and latency. [Dashboard](https://proxcy.riyo.me/) · [Dataset](https://github.com/ProxcyDev/Proxies)
 
 ## Browser tools
